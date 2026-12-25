@@ -1,5 +1,5 @@
 // All words and photos live here. Edit freely.
-const P=(n,c)=>[`assets/images/p${n}.jpg`,c];
+const P=(n,c)=>[`p${n}.jpg`,c];
 const DATA={
 askName:"Who goes there?",
 greeting:"Oh, it’s you, Dundudiiiii. We’ve been waiting.",
