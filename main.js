@@ -31,7 +31,7 @@ function galaxy(){
 }
 function chapter(i){
   const c=DATA.chapters[i];
-  win(`Chapter ${c.n}`,`<h2>${c.t}</h2><p class="note">${c.note}</p><div class="photos l${i<2?'hostel':i<4?'room':i<6?'orbit':'next'}">${c.photos.map(frame).join('')}</div><button class="star">Touch the little star</button><p class="hand" hidden>${c.secret}</p><button class="go">${i<6?'Next chapter':'The distance between us'}</button>`,galaxy,'space');
+  win(`Chapter ${c.n}`,`<h2>${c.t}</h2><p class="note">${c.note}</p><div class="photos l${i<2?'hostel':i<4?'room':i<6?'orbit':'next'}">${c.photos.map(frame).join('')}</div><button class="star">Psst, dundudiiiii ✦</button><p class="hand" hidden>${c.secret}</p><button class="go">${i<6?'Next chapter':'The distance between us'}</button>`,galaxy,'space');
   $('.star').onclick=()=>$('.hand').hidden=false;
   $('.go').onclick=()=>i<6?chapter(i+1):distance();
 }
